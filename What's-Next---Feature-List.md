@@ -9,7 +9,7 @@ You have come to the right place!
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like booking or hosting activities).
-* Logged in users are directed to a home page which displays the top questions.
+* Logged in users are directed to the splash page
 * Logged out users are directed to a splash page displaying several locations where popular activities are available.
 
 ## 2. Hosting on Heroku
@@ -25,14 +25,14 @@ You have come to the right place!
 * logged in users can cancel (delete) a scheduled activity
 * if a logged out users tries to book an activity, they are redirected to the login page.
 
-## 5. Ratings / Reviews
+## 5. Search
+* All users can search for activities by location.
+* All users can search for activities by availability.
+
+## 6. Ratings / Reviews
 * logged in users can leave reviews on activities they have done
 * logged in users can edit/update reviews they created.
 * logged in users can delete reviews they created.
-
-## 6. Search
-* All users can search for activities by location.
-* All users can search for activities by availability.
 
 ## 7. Categories for activities
 ## 8. User / Activity Host Profiles
