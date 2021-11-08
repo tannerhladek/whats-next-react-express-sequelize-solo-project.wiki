@@ -1,4 +1,4 @@
-
+![What's Next database schema](https://github.com/tannerhladek/whats-next-react-express-sequelize-solo-project/blob/main/backend/db/images/whats_next.png)
 
 ## Users Table
 | column_name     | column_type  | constraints      |
