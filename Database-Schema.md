@@ -24,7 +24,7 @@
 | lng         | int          | not null                              |
 | user_id     | int          | not null, FK (references users table) |
 
-## Review Table
+## Reviews Table
 | column_name | column_type | constraints                              |
 |-------------|-------------|------------------------------------------|
 | id          | int         | pk, not null                             |
