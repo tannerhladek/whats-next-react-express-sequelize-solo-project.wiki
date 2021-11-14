@@ -24,13 +24,13 @@
 | lng         | int          | not null                              |
 | user_id     | int          | not null, FK (references users table) |
 
-## Bookings Table
+## Review Table
 | column_name | column_type | constraints                              |
 |-------------|-------------|------------------------------------------|
 | id          | int         | pk, not null                             |
 | activity_id | int         | not null, FK (references activity table) |
 | user_id     | int         | not null, FK (references users table)    |
-| start_time  | datetime    | not null                                 |
+| content     | varchar     | not null                                 |
 
 ## Activity_Images Table
 | column_name | column_type | constraints                              |
